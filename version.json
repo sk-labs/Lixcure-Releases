@@ -1,14 +1,14 @@
 {
-  "latest_version": "1.4.27",
-  "notes": "v1.4.27 \"Rebound\"\n\n• Fixes the sync error some counters hit after updating (\"Expected 14 parameters, got 15\") — the red Error badge clears and syncing resumes on the next cycle\n• Healing continues: every register keeps filling up to the hospital's full history",
+  "latest_version": "1.4.28",
+  "notes": "v1.4.28\n\n• Hospital Setup — new workflow options: hide the consulting physician name from prescription prints (ON by default) and reassign a patient's sheet doctor to whoever performed their US / ECG\n• New Dental Unit: no dentist on staff? The OPD counter can assign patients to your Dental Unit member — the technician signs in to their own Dental counter with today's assigned patients and collects procedure fees (Extraction, RCT, …) that flow into the Revenue dashboard\n• Fixes the admin dashboard's Revenue Today card staying at Rs 0 until restart",
   "assets": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/sk-labs/Lixcure-Releases/main/builds/hms-windows-v1.4.27.zip",
-      "sha256": "2d798481c1ecf05cc8caa0b5ad1a01dc3f55e411f1080972acc2ddaef1d2bffe"
+      "url": "https://raw.githubusercontent.com/sk-labs/Lixcure-Releases/main/builds/hms-windows-v1.4.28.zip",
+      "sha256": "5be7a3aeaf18a9cd72541f2fed3b374391539084308ef9d614d064522369cbcc"
     },
     "windows_setup": {
-      "url": "https://raw.githubusercontent.com/sk-labs/Lixcure-Releases/main/builds/hms-windows-setup-v1.4.27.exe",
-      "sha256": "dc080a923d1d7fe6b603fa3ac35f4aa61eda849828f17cdeffbbb1d91072ad60"
+      "url": "https://raw.githubusercontent.com/sk-labs/Lixcure-Releases/main/builds/hms-windows-setup-v1.4.28.exe",
+      "sha256": "8a5a1a527fb5e0a5554e60f2fd785eb1d57923daf949d672564d718529ebcb03"
     }
   }
 }
